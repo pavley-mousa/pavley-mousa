@@ -8,9 +8,6 @@
 <a href="https://www.linkedin.com/in/pavley-mousa-715533341/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="mailto:bavlymosa29@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
 
 </div>
 
@@ -62,8 +59,8 @@ I also build larger full-stack applications, including academic workflow and e-c
 ## 🤝 Let's Connect
 
 - **LinkedIn:** [linkedin.com/in/pavley-mousa](https://www.linkedin.com/in/pavley-mousa-715533341/)
-- **Email:** [bavlymosa29@gmail.com](mailto:bavlymosa29@gmail.com)
 - **GitHub:** [@pavley-mousa](https://github.com/pavley-mousa)
+- **Professional inquiries:** Connect through LinkedIn.
 
 ---
 

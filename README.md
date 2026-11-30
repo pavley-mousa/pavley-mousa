@@ -43,6 +43,16 @@ I'm **Pavley Mousa**, a Software Engineering student from Egypt who enjoys turni
 | [Image Gallery](https://github.com/pavley-mousa/codealpha_tasks_image_gallery) | Responsive gallery with search, filters, lightbox navigation, and local image management. | HTML, CSS, JavaScript |
 
 
+## 🌐 Live Demos
+
+| Project | Live Site |
+|---|---|
+| Personal Portfolio | [Open website](https://codealphatasks-rho.vercel.app/) |
+| Music Player | [Open app](https://codealphatasksmusicplayer.vercel.app/) |
+| Image Gallery | [Open gallery](https://codealphatasksimagegallery.vercel.app/) |
+| BeVo Academic Portal | [Open application](https://bevo-gamma.vercel.app/) |
+| Samaan Storefront | [Open store](https://samaan-storefront.vercel.app/) |
+
 ### Additional Development Work
 
 I also build larger full-stack applications, including academic workflow and e-commerce projects. Their source repositories are currently private.

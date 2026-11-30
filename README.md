@@ -44,9 +44,9 @@ I'm **Pavley Mousa**, a Software Engineering student from Egypt who enjoys turni
 | [Personal Portfolio](https://github.com/pavley-mousa/codealpha_tasks) | Bilingual personal portfolio with editable projects, skills, and training sections. | HTML, CSS, JavaScript |
 | [Music Player](https://github.com/pavley-mousa/codealpha_tasks_Music_Player) | Customizable music player with playlists, track management, and multiple audio sources. | HTML, CSS, JavaScript |
 | [Image Gallery](https://github.com/pavley-mousa/codealpha_tasks_image_gallery) | Responsive gallery with search, filters, lightbox navigation, and local image management. | HTML, CSS, JavaScript |
-| [Birthday Animation](https://github.com/pavley-mousa/birthday) | Full-screen Python animation with a photo slideshow and celebration sequence. | Python, OpenCV |
 
-### More Development Work
+
+### Additional Development Work
 
 I also build larger full-stack applications, including academic workflow and e-commerce projects. Their source repositories are currently private.
 
